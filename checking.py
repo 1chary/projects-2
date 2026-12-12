@@ -12,3 +12,8 @@ print(first_result)
 print(second_result)
 print(difference)
 print(message)
+
+def greet_chary():
+    print("Hi Chary")
+
+greet_chary()
